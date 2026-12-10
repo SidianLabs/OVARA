@@ -2,10 +2,14 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><a href="https://e2b.dev/startups"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SidianLabs/.github/main/assets/partners/e2b-dark.svg"><img src="https://raw.githubusercontent.com/SidianLabs/.github/main/assets/partners/e2b.svg" height="26" alt="E2B"></picture></a><br><sub>Sponsored by E2B for Startups</sub></td>
-    <td align="center" width="25%"><a href="https://www.nvidia.com/en-us/startups/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SidianLabs/.github/main/assets/partners/nvidia-dark.svg"><img src="https://raw.githubusercontent.com/SidianLabs/.github/main/assets/partners/nvidia.svg" height="26" alt="NVIDIA"></picture></a><br><sub>NVIDIA Inception member</sub></td>
-    <td align="center" width="25%"><a href="https://claude.com/programs/startups"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SidianLabs/.github/main/assets/partners/claude-dark.svg"><img src="https://raw.githubusercontent.com/SidianLabs/.github/main/assets/partners/claude.svg" height="26" alt="Claude"></picture></a><br><sub>Claude for Startups member</sub></td>
-    <td align="center" width="25%"><a href="https://www.cloudflare.com/forstartups/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SidianLabs/.github/main/assets/partners/cloudflare-dark.svg"><img src="https://raw.githubusercontent.com/SidianLabs/.github/main/assets/partners/cloudflare.svg" height="32" alt="Cloudflare"></picture></a><br><sub>Cloudflare for Startups member</sub></td>
+    <th colspan="3"><sub>SPONSORED BY</sub></th>
+    <th><sub>MEMBER OF</sub></th>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="https://e2b.dev/startups"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SidianLabs/.github/main/assets/partners/e2b-dark.svg"><img src="https://raw.githubusercontent.com/SidianLabs/.github/main/assets/partners/e2b.svg" height="26" alt="E2B for Startups"></picture></a></td>
+    <td align="center" width="25%"><a href="https://claude.com/programs/startups"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SidianLabs/.github/main/assets/partners/claude-dark.svg"><img src="https://raw.githubusercontent.com/SidianLabs/.github/main/assets/partners/claude.svg" height="28" alt="Claude for Startups"></picture></a></td>
+    <td align="center" width="25%"><a href="https://www.cloudflare.com/forstartups/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SidianLabs/.github/main/assets/partners/cloudflare-dark.svg"><img src="https://raw.githubusercontent.com/SidianLabs/.github/main/assets/partners/cloudflare.svg" height="34" alt="Cloudflare for Startups"></picture></a></td>
+    <td align="center" width="25%"><a href="https://www.nvidia.com/en-us/startups/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SidianLabs/.github/main/assets/partners/nvidia-dark.svg"><img src="https://raw.githubusercontent.com/SidianLabs/.github/main/assets/partners/nvidia.svg" height="26" alt="NVIDIA Inception"></picture></a></td>
   </tr>
 </table>
 
