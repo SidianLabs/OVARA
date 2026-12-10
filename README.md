@@ -1,5 +1,10 @@
 # Ovara
 
+[![SPONSORED BY E2B FOR STARTUPS](https://img.shields.io/badge/SPONSORED%20BY-E2B%20FOR%20STARTUPS-ff3001?style=for-the-badge&labelColor=black)](https://e2b.dev/startups)
+[![MEMBER OF NVIDIA INCEPTION](https://img.shields.io/badge/MEMBER%20OF-NVIDIA%20INCEPTION-76b900?style=for-the-badge&labelColor=black)](https://www.nvidia.com/en-us/startups/)
+[![MEMBER OF CLAUDE FOR STARTUPS](https://img.shields.io/badge/MEMBER%20OF-CLAUDE%20FOR%20STARTUPS-d97757?style=for-the-badge&labelColor=black)](https://claude.com/programs/startups)
+[![MEMBER OF CLOUDFLARE FOR STARTUPS](https://img.shields.io/badge/MEMBER%20OF-CLOUDFLARE%20FOR%20STARTUPS-f38020?style=for-the-badge&labelColor=black)](https://www.cloudflare.com/forstartups/)
+
 **A checkpoint for AI agents. Reading from trusted places is free, anything else needs your OK, and every decision leaves a receipt.**
 
 You give a coding agent (Claude Code, Devin, a CI bot…) real tokens and let it
